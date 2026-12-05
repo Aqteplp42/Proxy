@@ -1,0 +1,10 @@
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\bin\Debug\Proxy.exe.config
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\bin\Debug\Proxy.exe
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\bin\Debug\Proxy.pdb
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.csproj.AssemblyReference.cache
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.fMain.resources
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.Properties.Resources.resources
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.csproj.GenerateResource.cache
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.csproj.CoreCompileInputs.cache
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.exe
+C:\Users\Aqtepl\source\repos\Proxy\Proxy\obj\Debug\Proxy.pdb
